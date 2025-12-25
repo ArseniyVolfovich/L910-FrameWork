@@ -1,0 +1,11 @@
+{
+  "name": "labaframeworkserver",
+  "version": "1.0.0",
+  "description": "Minimalistic web framework on pure Node.js (http)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
