@@ -1,11 +1,14 @@
 {
-  "name": "labaframeworkserver",
+  "name": "L910-framework",
   "version": "1.0.0",
-  "description": "Minimalistic web framework on pure Node.js (http)",
-  "main": "index.js",
+  "description": "Минималистичный веб-фреймворк для Node.js",
+  "main": "server.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node server.js",
+    "dev": "node server.js"
   },
+  "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "type": "commonjs"
 }
